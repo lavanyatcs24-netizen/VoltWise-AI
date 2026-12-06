@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="52" viewBox="0 0 300 52" role="img" aria-labelledby="title">
+  <title id="title">VOLTWISE AI battery intelligence</title>
+  <rect x="2" y="5" width="42" height="42" rx="12" fill="#29d5b0"/>
+  <path d="M25 11 13 29h9l-2 12 13-19h-9l1-11Z" fill="#0c1420"/>
+  <text x="56" y="27" fill="#f3f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">VOLTWISE AI</text>
+  <text x="57" y="41" fill="#8ea2b6" font-family="Segoe UI,Arial,sans-serif" font-size="8" font-weight="600" letter-spacing="1.5">BATTERY INTELLIGENCE</text>
+</svg>
